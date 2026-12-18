@@ -1,0 +1,42 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "**/*.qmd"
+
+execute:
+  freeze: auto
+
+author: "Igor Kan"
+
+website:
+  title: "Ukrainian Notes"
+  site-url: "https://igor-kan.github.io/ukrainiannotes"
+  repo-url: "https://github.com/igor-kan/ukrainiannotes"
+  description: "Study notes for Ukrainian"
+  page-footer: "© 2026 Igor Kan"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: posts/index.qmd
+        text: Posts
+    right:
+      - href: https://ukrainiannotes.substack.com
+        text: Substack
+
+format:
+  html:
+    theme:
+      light: cosmo
+      dark: darkly
+    css: styles.css
+    toc: true
+    toc-depth: 3
+    math: true
+    code-fold: show
+    code-tools: true
+    code-copy: true
+    date-format: "YYYY-MM-DD"
+    fig-align: center
+    fig-responsive: true

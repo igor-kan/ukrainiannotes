@@ -1,0 +1,35 @@
+---
+title: "Ukrainian Notes"
+subtitle: "Study notes for Ukrainian"
+page-layout: full
+listing:
+  contents: "posts/*/index.qmd"
+  sort: "date desc"
+  type: default
+  categories: true
+  sort-ui: [date, title]
+  filter-ui: true
+  fields: [date, title, categories]
+---
+
+::: {.hero-banner}
+# Ukrainian Notes
+### Study notes for Ukrainian
+:::
+
+::: {.callout-note}
+## About this archive
+This site mirrors the Substack publication [Ukrainian Notes](https://ukrainiannotes.substack.com) and publishes each post in Quarto format, preserving the original essay and adding expanded material—code, equations, tables, and worked examples—that did not fit the newsletter format.
+:::
+
+## About
+
+Study notes and learning material for Ukrainian: Cyrillic alphabet, pronunciation, core vocabulary, grammar patterns, and reading practice.
+
+## What you will find
+
+- Cyrillic alphabet & pronunciation
+- Core vocabulary
+- Grammar patterns
+- Reading practice
+- Cultural notes

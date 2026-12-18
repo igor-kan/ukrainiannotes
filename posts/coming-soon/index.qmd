@@ -1,0 +1,38 @@
+---
+title: "Coming soon"
+subtitle: "Study notes for Ukrainian"
+description: "Study notes and learning material for Ukrainian: Cyrillic alphabet, pronunciation, core vocabulary, grammar patterns, and reading practice."
+author: "Igor Kan"
+date: "2026-03-21"
+categories: ["Ukrainian Notes"]
+format:
+  html:
+    toc: true
+    toc-depth: 3
+---
+
+::: {.callout-note}
+## Coming soon
+
+**Ukrainian Notes** is preparing its first issues. This page will be updated as posts are published on the [Substack publication](https://ukrainiannotes.substack.com).
+:::
+
+## About Ukrainian Notes
+
+Study notes and learning material for Ukrainian: Cyrillic alphabet, pronunciation, core vocabulary, grammar patterns, and reading practice.
+
+## Planned themes
+
+- Cyrillic alphabet & pronunciation
+- Core vocabulary
+- Grammar patterns
+- Reading practice
+- Cultural notes
+
+## Original post
+
+The original Substack placeholder reads: *"Coming soon"*.
+
+## Revision history
+
+- v1.0.0 - 2026-03-21
